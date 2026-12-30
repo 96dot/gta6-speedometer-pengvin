@@ -1,0 +1,7 @@
+name = "GTA 6 Speedometer"
+version = "0.5.0-pengvin.1"
+author = "UriFuentes (PengVIn port)"
+description = "Bottom-right minimap speed ring (mph or km/h) with a sliding road speed-limit sign, plain-text fallback mode, in-game phone settings app, and live PengVIn settings."
+library = "gta6_speedometer.so"
+abi = "1.0"
+enabled = false
